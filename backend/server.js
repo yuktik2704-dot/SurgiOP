@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors');
-const { v4: uuidv4 } = require('uuid');
-const axios = require('axios'); 
+const { v4: uuidv4 } = require('./node_modules1/uuid/dist/esm-browser');
+const axios = require('./node_modules1/axios/index.d.cts'); 
 const app = express();
 
 app.use(cors());
