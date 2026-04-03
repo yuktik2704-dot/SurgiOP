@@ -1,0 +1,6 @@
+scikit-learn
+pandas
+numpy
+flask
+python-dotenv
+setuptools<82.0.0
